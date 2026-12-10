@@ -1,6 +1,6 @@
 [versions]
-minecraft = "26.3"
-paper-build = "255-stable"
+minecraft = "26.4"
+paper-build = "58-alpha"
 bstats = "3.2.1"
 shadow = "9.6.1"
 run-paper = "3.1.0"
