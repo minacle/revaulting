@@ -56,7 +56,7 @@ This data can be accessed by other plugins for advanced features or statistics.
 
 ## 📜 Compatibility
 
-- **Minecraft Version**: 1.21.4 and above
+- **Minecraft Version**: 1.21.5 and above
 - **Server**: [PaperMC](https://papermc.io) (and forks supporting Paper plugins)
 
 ## 🤝 Contributing
